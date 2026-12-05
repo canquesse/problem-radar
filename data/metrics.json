@@ -1,0 +1,23 @@
+{
+ "byState": {
+  "early_signal": 2394,
+  "fix_coming": 202,
+  "resolved": 348,
+  "retracted": 5,
+  "watching": 1,
+  "worth_trying": 15
+ },
+ "cards": 2965,
+ "changedByNewEvidence": 448,
+ "closedWithoutFix": 667,
+ "conflicts": 2,
+ "firstHandCases": 3045,
+ "generatedAt": "2026-12-05T12:51:10.652Z",
+ "genuineResolutions": 270,
+ "publishedEver": 567,
+ "publishedNow": 565,
+ "qualityRetractions": 4,
+ "records": 73166,
+ "transitions": 692,
+ "verifiedTeams": 58
+}

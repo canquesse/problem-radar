@@ -1,0 +1,2219 @@
+{
+ "i-059044954603": {
+  "counts": {
+   "complaints": 0,
+   "pay": 1,
+   "questions": 0,
+   "seeking": 0,
+   "unanswered": 1,
+   "views": 0
+  },
+  "coverage": 0,
+  "demandScore": 8,
+  "domain": "hardware",
+  "evidence": [
+   {
+    "answered": false,
+    "at": "2026-11-09T11:39:27Z",
+    "kind": "pay",
+    "quote": "In the end it's totally possible that I would pay more for electricity running Qwen for 24 hours churning on some complex problem vs.",
+    "source": "hn",
+    "title": "In the end it's totally possible that I would pay more for electricity running Qwen for 24 hours churning on some complex problem vs.",
+    "url": "https://news.ycombinator.com/item?id=50424224",
+    "views": 0
+   }
+  ],
+  "families": [
+   "hn"
+  ],
+  "firstSeenAt": "2026-11-27T13:38:46.939Z",
+  "firstStepTr": "Yapay zeka modellerini yerel olarak çalıştırmak için çeşitli donanım yapılandırmalarının güç tüketimini araştırmak ve optimizasyon stratejilerini belirlemek.",
+  "id": "i-059044954603",
+  "idea": "An energy-efficient local compute solution or optimization service for running AI models like Qwen on complex problems.",
+  "ideaTrLlm": "Qwen gibi yapay zeka modellerini karmaşık sorunlar üzerinde çalıştırmak için enerji verimli bir yerel hesaplama çözümü veya optimizasyon hizmeti.",
+  "judged": true,
+  "lastActivityAt": "2026-11-09T11:39:27Z",
+  "nextStep": {
+   "code": "talk_payers",
+   "params": {
+    "n": 1
+   },
+   "size": "Interview first"
+  },
+  "people": 1,
+  "phrased": false,
+  "previousVerdict": null,
+  "problemTr": "Karmaşık sorunlar üzerinde uzun süre yerel yapay zeka modelleri çalıştırmak önemli elektrik maliyetleri doğurabilir.",
+  "ruleIdea": false,
+  "score": 8,
+  "signature": "059044954603",
+  "solutions": [],
+  "sources": [
+   "hn"
+  ],
+  "strength": "signal",
+  "sub": "compute",
+  "title": "In the end it's totally possible that I would pay more for electricity running Qwen for 24 hours churning on some complex problem vs.",
+  "type": "product",
+  "verdict": "open",
+  "verdictSince": "2026-11-27T13:38:46.939Z",
+  "whoTr": "Karmaşık sorunlar için yapay zeka modellerini yerel olarak çalıştırmayı tercih eden, elektrik maliyetleri yüksek olsa bile verimlilikten faydalanacak kullanıcılar.",
+  "whyOpenTr": "Kullanıcı daha fazla elektrik parası ödemeye istekli, bu da mevcut çözümlerin bu senaryoda maliyet-verimlilik açısından optimize edilmediğini veya yerel hesaplamanın faydalarının maliyeti aştığını, ancak optimize edilmiş bir çözümün daha iyi olacağını ima ediyor."
+ },
+ "i-127664a52976": {
+  "counts": {
+   "complaints": 0,
+   "pay": 0,
+   "questions": 0,
+   "seeking": 1,
+   "unanswered": 1,
+   "views": 43
+  },
+  "coverage": 0,
+  "demandScore": 7.1,
+  "domain": "computer",
+  "evidence": [
+   {
+    "answered": false,
+    "at": "2026-11-12T09:33:02.000Z",
+    "kind": "seeking",
+    "quote": "How to set up an isolated environment for C++ development session, with the ability to run scripts?",
+    "source": "se:softwarerecs",
+    "title": "How to set up an isolated environment for C++ development session, with the ability to run scripts?",
+    "url": "https://softwarerecs.stackexchange.com/questions/95785/how-to-set-up-an-isolated-environment-for-c-development-session-with-the-abil",
+    "views": 43
+   }
+  ],
+  "families": [
+   "stackexchange"
+  ],
+  "firstSeenAt": "2026-11-27T13:38:46.939Z",
+  "firstStepTr": "Mevcut sanallaştırma veya konteyner teknolojilerini (Docker, Vagrant) C++ geliştirme araçları ve betik motorları ile entegre eden bir prototip oluşturmak.",
+  "id": "i-127664a52976",
+  "idea": "A tool for isolated C++ development environments with scripting capabilities.",
+  "ideaTrLlm": "Betik çalıştırma yeteneğine sahip izole C++ geliştirme ortamları için bir araç.",
+  "judged": true,
+  "lastActivityAt": "2026-11-12T09:33:02.000Z",
+  "nextStep": {
+   "code": "validate",
+   "params": {},
+   "size": "Interview first"
+  },
+  "people": 1,
+  "phrased": false,
+  "previousVerdict": null,
+  "problemTr": "C++ geliştirme oturumları için betik çalıştırma yeteneğine sahip izole bir ortam kurmakta zorlanıyorlar.",
+  "ruleIdea": false,
+  "score": 7.1,
+  "signature": "127664a52976",
+  "solutions": [],
+  "sources": [
+   "se:softwarerecs"
+  ],
+  "strength": "signal",
+  "sub": "devtools",
+  "title": "How to set up an isolated environment for C++ development session, with the ability to run scripts?",
+  "type": "project",
+  "verdict": "open",
+  "verdictSince": "2026-11-27T13:38:46.939Z",
+  "whoTr": "C++ geliştiricileri.",
+  "whyOpenTr": "Mevcut çözümlerin bu spesifik ihtiyacı tam olarak karşılamadığı veya entegre bir çözümün olmadığı anlaşılıyor."
+ },
+ "i-151055b9e754": {
+  "counts": {
+   "complaints": 0,
+   "pay": 1,
+   "questions": 0,
+   "seeking": 0,
+   "unanswered": 1,
+   "views": 0
+  },
+  "coverage": 0,
+  "demandScore": 8,
+  "domain": "industry",
+  "evidence": [
+   {
+    "answered": false,
+    "at": "2026-11-10T19:57:39Z",
+    "kind": "pay",
+    "quote": "The segmentation is strange as offering this as 'up-sell' is 100% businesses would pay for.",
+    "source": "hn",
+    "title": "The segmentation is strange as offering this as 'up-sell' is 100% businesses would pay for.",
+    "url": "https://news.ycombinator.com/item?id=50445475",
+    "views": 0
+   }
+  ],
+  "families": [
+   "hn"
+  ],
+  "firstSeenAt": "2026-11-27T13:38:46.939Z",
+  "firstStepTr": "Yaygın iş segmentasyonu zorluklarını ve bunların ek satışla nasıl ilişkili olduğunu belirlemek.",
+  "id": "i-151055b9e754",
+  "idea": "A business segmentation and up-sell strategy tool/service.",
+  "ideaTrLlm": "İşletmeler için segmentasyon ve ek satış stratejileri aracı/hizmeti.",
+  "judged": true,
+  "lastActivityAt": "2026-11-10T19:57:39Z",
+  "nextStep": {
+   "code": "talk_payers",
+   "params": {
+    "n": 1
+   },
+   "size": "Interview first"
+  },
+  "people": 1,
+  "phrased": false,
+  "previousVerdict": null,
+  "problemTr": "Mevcut segmentasyon ve ek satış teklifleri yetersiz veya garip.",
+  "ruleIdea": false,
+  "score": 8,
+  "signature": "151055b9e754",
+  "solutions": [],
+  "sources": [
+   "hn"
+  ],
+  "strength": "signal",
+  "sub": "operations",
+  "title": "The segmentation is strange as offering this as 'up-sell' is 100% businesses would pay for.",
+  "type": "startup",
+  "verdict": "open",
+  "verdictSince": "2026-11-27T13:38:46.939Z",
+  "whoTr": "İşletmeler.",
+  "whyOpenTr": "Alıntı, mevcut tekliflerin ihtiyacı karşılamadığını veya kötü yapılandırıldığını ('ek satış olarak sunmak garip') ima ediyor."
+ },
+ "i-1c85dd903f96": {
+  "counts": {
+   "complaints": 0,
+   "pay": 0,
+   "questions": 2,
+   "seeking": 0,
+   "unanswered": 2,
+   "views": 684
+  },
+  "coverage": 0,
+  "demandScore": 9.6,
+  "domain": "math",
+  "evidence": [
+   {
+    "answered": false,
+    "at": "2026-11-23T12:18:26.026Z",
+    "kind": "question",
+    "quote": "How Can I Build a Real-Time Messaging Backend Using Julia?",
+    "source": "forum:discourse.julialang.org",
+    "title": "How Can I Build a Real-Time Messaging Backend Using Julia?",
+    "url": "https://discourse.julialang.org/t/how-can-i-build-a-real-time-messaging-backend-using-julia/143128",
+    "views": 473
+   },
+   {
+    "answered": false,
+    "at": "2026-11-25T09:54:08.526Z",
+    "kind": "question",
+    "quote": "Can I build an instant messaging application using Julia, or is it better to use an existing solution?",
+    "source": "forum:discourse.julialang.org",
+    "title": "Can I build an instant messaging application using Julia, or is it better to use an existing solution?",
+    "url": "https://discourse.julialang.org/t/can-i-build-an-instant-messaging-application-using-julia-or-is-it-better-to-use-an-existing-solution/143189",
+    "views": 211
+   }
+  ],
+  "families": [
+   "forum"
+  ],
+  "firstSeenAt": "2026-11-27T04:04:52.420Z",
+  "firstStepTr": "Julia'da basit bir WebSocket sunucusu kurarak temel bir mesajlaşma prototipi oluşturmak.",
+  "id": "i-1c85dd903f96",
+  "idea": "A Julia framework or comprehensive guide for building real-time messaging backends.",
+  "ideaTrLlm": "Gerçek zamanlı mesajlaşma arka uçları oluşturmak için bir Julia çatısı veya kapsamlı bir rehber.",
+  "judged": true,
+  "lastActivityAt": "2026-11-25T09:54:08.526Z",
+  "nextStep": {
+   "code": "prototype",
+   "params": {
+    "n": 2
+   },
+   "size": "Weekend prototype"
+  },
+  "people": 2,
+  "phrased": false,
+  "previousVerdict": null,
+  "problemTr": "Julia ile gerçek zamanlı mesajlaşma arka uçları oluşturmanın en iyi yolunu veya mevcut çözümlerle karşılaştırmasını merak ediyorlar, bu da bu alanda net bir yol haritası veya araç eksikliği olduğunu düşündürüyor.",
+  "ruleIdea": false,
+  "score": 9.6,
+  "signature": "81a2d8159046",
+  "solutions": [],
+  "sources": [
+   "forum:discourse.julialang.org"
+  ],
+  "strength": "emerging",
+  "sub": "scicomp",
+  "title": "How Can I Build a Real-Time Messaging Backend Using Julia?",
+  "type": "project",
+  "verdict": "open",
+  "verdictSince": "2026-11-27T04:04:52.420Z",
+  "whoTr": "Julia kullanarak gerçek zamanlı mesajlaşma uygulamaları geliştirmek isteyen geliştiriciler.",
+  "whyOpenTr": "Julia ekosisteminde gerçek zamanlı mesajlaşma için özel olarak tasarlanmış veya yaygın olarak kabul görmüş bir çözümün eksikliği olduğu anlaşılıyor."
+ },
+ "i-1e8964a4af58": {
+  "counts": {
+   "complaints": 0,
+   "pay": 1,
+   "questions": 1,
+   "seeking": 0,
+   "unanswered": 1,
+   "views": 10
+  },
+  "coverage": 11.96,
+  "demandScore": 10.8,
+  "domain": "computer",
+  "evidence": [
+   {
+    "answered": false,
+    "at": "2026-11-23T15:46:26Z",
+    "kind": "pay",
+    "quote": "Pre-AI this would require months of repetitive mind-numbing work that no hobbyist would endure and no corporation would pay for.",
+    "source": "hn",
+    "title": "Pre-AI this would require months of repetitive mind-numbing work that no hobbyist would endure and no corporation would pay for.",
+    "url": "https://news.ycombinator.com/item?id=50613788",
+    "views": 0
+   },
+   {
+    "answered": true,
+    "at": "2026-11-29T15:13:25Z",
+    "kind": "question",
+    "quote": "Tips/suggestions to build a software/AI \"Personal Assistant\"?",
+    "source": "hn",
+    "title": "Tips/suggestions to build a software/AI \"Personal Assistant\"?",
+    "url": "https://news.ycombinator.com/item?id=50688688",
+    "views": 10
+   }
+  ],
+  "families": [
+   "hn"
+  ],
+  "firstSeenAt": "2026-12-05T11:28:19.170Z",
+  "firstStepTr": "Belirli bir tekrarlayan görevi otomatikleştiren basit bir yapay zeka aracı prototipi geliştirmek.",
+  "id": "i-1e8964a4af58",
+  "idea": "An AI-powered personal assistant that automates repetitive, mind-numbing tasks.",
+  "ideaTrLlm": "Tekrarlayan, sıkıcı işleri otomatikleştiren yapay zeka destekli bir kişisel asistan.",
+  "judged": true,
+  "lastActivityAt": "2026-11-29T15:13:25Z",
+  "nextStep": {
+   "code": "talk_payers",
+   "params": {
+    "n": 1
+   },
+   "size": "Interview first"
+  },
+  "people": 2,
+  "phrased": false,
+  "previousVerdict": null,
+  "problemTr": "İnsanların aylarca süren tekrarlayan ve sıkıcı işleri yapmak istememesi veya bunun için ödeme yapmak istememesi.",
+  "ruleIdea": false,
+  "score": 2.7,
+  "signature": "9429e5457719",
+  "solutions": [
+   {
+    "kind": "new_repo",
+    "similarity": 0.61,
+    "title": "CodeGeek04/agent-desktop-fleet",
+    "url": "https://github.com/CodeGeek04/agent-desktop-fleet"
+   },
+   {
+    "kind": "product",
+    "similarity": 0.61,
+    "title": "Fleetify",
+    "url": "https://www.producthunt.com/products/fleetify"
+   },
+   {
+    "kind": "launch",
+    "similarity": 0.59,
+    "title": "Show HN: Memora – self-hosted, file-first personal AI assistant",
+    "url": "https://news.ycombinator.com/item?id=50653773"
+   },
+   {
+    "kind": "new_repo",
+    "similarity": 0.59,
+    "title": "ankitjha67/JARVIS",
+    "url": "https://github.com/ankitjha67/JARVIS"
+   },
+   {
+    "kind": "new_repo",
+    "similarity": 0.59,
+    "title": "UseKuriko/kuriko",
+    "url": "https://github.com/UseKuriko/kuriko"
+   },
+   {
+    "kind": "product",
+    "similarity": 0.57,
+    "title": "Bifura",
+    "url": "https://www.producthunt.com/products/bifura"
+   }
+  ],
+  "sources": [
+   "hn"
+  ],
+  "strength": "emerging",
+  "sub": "ai",
+  "title": "Tips/suggestions to build a software/AI \"Personal Assistant\"?",
+  "type": "startup",
+  "verdict": "crowded",
+  "verdictSince": "2026-12-05T11:28:19.170Z",
+  "whoTr": "Tekrarlayan ve sıkıcı işlerden kurtulmak isteyen hobiler ve şirketler.",
+  "whyOpenTr": "Mevcut çözümlerin bu tür işleri otomatikleştirmede yetersiz kaldığı veya maliyetli olduğu anlaşılıyor."
+ },
+ "i-20a4386679ed": {
+  "counts": {
+   "complaints": 0,
+   "pay": 0,
+   "questions": 2,
+   "seeking": 0,
+   "unanswered": 2,
+   "views": 84
+  },
+  "coverage": 0,
+  "demandScore": 8.7,
+  "domain": "computer",
+  "evidence": [
+   {
+    "answered": false,
+    "at": "2026-12-02T01:33:05.395Z",
+    "kind": "question",
+    "quote": "How Do You Mix Simulation and Real Robot Data in a PyTorch Dataset?",
+    "source": "forum:discuss.pytorch.org",
+    "title": "How Do You Mix Simulation and Real Robot Data in a PyTorch Dataset?",
+    "url": "https://discuss.pytorch.org/t/how-do-you-mix-simulation-and-real-robot-data-in-a-pytorch-dataset/226166",
+    "views": 70
+   },
+   {
+    "answered": false,
+    "at": "2026-12-05T05:40:56.989Z",
+    "kind": "question",
+    "quote": "How Do You Balance Simulated and Real Robot Data in a PyTorch DataLoader?",
+    "source": "forum:discuss.pytorch.org",
+    "title": "How Do You Balance Simulated and Real Robot Data in a PyTorch DataLoader?",
+    "url": "https://discuss.pytorch.org/t/how-do-you-balance-simulated-and-real-robot-data-in-a-pytorch-dataloader/226206",
+    "views": 14
+   }
+  ],
+  "families": [
+   "forum"
+  ],
+  "firstSeenAt": "2026-12-05T06:49:41.460Z",
+  "firstStepTr": "Simülasyon ve gerçek verileri ağırlıklandırma mekanizmasına sahip temel bir PyTorch DataLoader sarmalayıcısı yazmak.",
+  "id": "i-20a4386679ed",
+  "idea": "A specialized PyTorch data loader library for mixing simulation and real robot data",
+  "ideaTrLlm": "Simülasyon ve gerçek robot verilerini karıştırmak için özelleşmiş bir PyTorch veri yükleyici kütüphanesi",
+  "judged": true,
+  "lastActivityAt": "2026-12-05T05:40:56.989Z",
+  "nextStep": {
+   "code": "prototype",
+   "params": {
+    "n": 2
+   },
+   "size": "Weekend prototype"
+  },
+  "people": 2,
+  "phrased": false,
+  "previousVerdict": null,
+  "problemTr": "Simülasyon verileri ile gerçek robot verilerini PyTorch veri setlerinde etkili bir şekilde harmanlayıp dengeleyememe.",
+  "ruleIdea": false,
+  "score": 8.7,
+  "signature": "5eece318b41a",
+  "solutions": [],
+  "sources": [
+   "forum:discuss.pytorch.org"
+  ],
+  "strength": "emerging",
+  "sub": "ai",
+  "title": "How Do You Balance Simulated and Real Robot Data in a PyTorch DataLoader?",
+  "type": "product",
+  "verdict": "open",
+  "verdictSince": "2026-12-05T06:49:41.460Z",
+  "whoTr": "Robotik ve yapay zeka geliştiricileri",
+  "whyOpenTr": "Geliştiricilerin forumlarda bu verilerin nasıl karıştırılacağına dair soru sorması, standart bir kütüphane veya rehber eksikliğini gösteriyor."
+ },
+ "i-25fafb3f1ad7": {
+  "counts": {
+   "complaints": 0,
+   "pay": 1,
+   "questions": 0,
+   "seeking": 0,
+   "unanswered": 1,
+   "views": 0
+  },
+  "coverage": 0,
+  "demandScore": 8,
+  "domain": "mechanical",
+  "evidence": [
+   {
+    "answered": false,
+    "at": "2026-10-29T12:14:01Z",
+    "kind": "pay",
+    "quote": "I would pay $20 for a used printer, but the few Brother printers I found are always $69 or thereabouts.",
+    "source": "hn",
+    "title": "I would pay $20 for a used printer, but the few Brother printers I found are always $69 or thereabouts.",
+    "url": "https://news.ycombinator.com/item?id=50287737",
+    "views": 0
+   }
+  ],
+  "families": [
+   "hn"
+  ],
+  "firstSeenAt": "2026-11-27T04:04:52.420Z",
+  "firstStepTr": "Çok ucuz ikinci el yazıcılar için tedarik zincirini ve potansiyel yenileme maliyetlerini araştırmak.",
+  "id": "i-25fafb3f1ad7",
+  "idea": "A marketplace or service for very low-cost used printers (e.g., around $20).",
+  "ideaTrLlm": "Çok düşük maliyetli ikinci el yazıcılar (örneğin 20 dolar civarı) için bir pazar yeri veya hizmet.",
+  "judged": true,
+  "lastActivityAt": "2026-10-29T12:14:01Z",
+  "nextStep": {
+   "code": "talk_payers",
+   "params": {
+    "n": 1
+   },
+   "size": "Interview first"
+  },
+  "people": 1,
+  "phrased": false,
+  "previousVerdict": null,
+  "problemTr": "İkinci el yazıcılar genellikle bazı tüketicilerin temel, kullanılmış bir model için ödemeye razı olduğundan daha yüksek fiyatlandırılıyor.",
+  "ruleIdea": false,
+  "score": 8,
+  "signature": "25fafb3f1ad7",
+  "solutions": [],
+  "sources": [
+   "hn"
+  ],
+  "strength": "signal",
+  "sub": "additive",
+  "title": "I would pay $20 for a used printer, but the few Brother printers I found are always $69 or thereabouts.",
+  "type": "startup",
+  "verdict": "open",
+  "verdictSince": "2026-11-27T04:04:52.420Z",
+  "whoTr": "Çok uygun fiyatlı ikinci el yazıcı arayan bireyler.",
+  "whyOpenTr": "Alıntı, çok ucuz ikinci el yazıcılar için talep ve arz arasında bir fiyat uyumsuzluğu olduğunu gösteriyor."
+ },
+ "i-31ba95d7f60e": {
+  "counts": {
+   "complaints": 0,
+   "pay": 0,
+   "questions": 0,
+   "seeking": 1,
+   "unanswered": 1,
+   "views": 42
+  },
+  "coverage": 0,
+  "demandScore": 7.1,
+  "domain": "computer",
+  "evidence": [
+   {
+    "answered": false,
+    "at": "2026-11-09T18:50:41.000Z",
+    "kind": "seeking",
+    "quote": "One static docs site from OpenAPI, MCP, and Doxygen specs?",
+    "source": "se:softwarerecs",
+    "title": "One static docs site from OpenAPI, MCP, and Doxygen specs?",
+    "url": "https://softwarerecs.stackexchange.com/questions/95778/one-static-docs-site-from-openapi-mcp-and-doxygen-specs",
+    "views": 42
+   }
+  ],
+  "families": [
+   "stackexchange"
+  ],
+  "firstSeenAt": "2026-11-27T13:38:46.939Z",
+  "firstStepTr": "OpenAPI, Doxygen ve varsayımsal bir MCP formatından veri çekebilen ve bunları tek bir statik site şablonuna dönüştürebilen bir komut satırı aracı prototipi geliştirmek.",
+  "id": "i-31ba95d7f60e",
+  "idea": "A documentation generator that consolidates OpenAPI, MCP, and Doxygen specs into a single static site.",
+  "ideaTrLlm": "OpenAPI, MCP ve Doxygen spesifikasyonlarını tek bir statik siteye birleştiren bir dokümantasyon oluşturucu.",
+  "judged": true,
+  "lastActivityAt": "2026-11-09T18:50:41.000Z",
+  "nextStep": {
+   "code": "validate",
+   "params": {},
+   "size": "Interview first"
+  },
+  "people": 1,
+  "phrased": false,
+  "previousVerdict": null,
+  "problemTr": "Farklı spesifikasyonlardan (OpenAPI, MCP, Doxygen) gelen dokümantasyonu tek bir tutarlı statik sitede birleştirmekte zorlanıyorlar.",
+  "ruleIdea": false,
+  "score": 7.1,
+  "signature": "31ba95d7f60e",
+  "solutions": [],
+  "sources": [
+   "se:softwarerecs"
+  ],
+  "strength": "signal",
+  "sub": "devtools",
+  "title": "One static docs site from OpenAPI, MCP, and Doxygen specs?",
+  "type": "product",
+  "verdict": "open",
+  "verdictSince": "2026-11-27T13:38:46.939Z",
+  "whoTr": "Birden fazla dokümantasyon kaynağına sahip yazılım geliştiriciler ve teknik yazarlar.",
+  "whyOpenTr": "Mevcut araçların bu üç farklı formatı tek bir çıktıya dönüştürme konusunda entegre bir çözüm sunmadığı anlaşılıyor."
+ },
+ "i-367a60f4fcc8": {
+  "counts": {
+   "complaints": 0,
+   "pay": 0,
+   "questions": 2,
+   "seeking": 0,
+   "unanswered": 2,
+   "views": 30
+  },
+  "coverage": 0,
+  "demandScore": 8.2,
+  "domain": "cyber",
+  "evidence": [
+   {
+    "answered": false,
+    "at": "2026-12-03T12:42:10Z",
+    "kind": "question",
+    "quote": "How non-tech business owners can stay secure in current environment?",
+    "source": "hn",
+    "title": "How non-tech business owners can stay secure in current environment?",
+    "url": "https://news.ycombinator.com/item?id=50744771",
+    "views": 20
+   },
+   {
+    "answered": false,
+    "at": "2026-11-29T22:01:35Z",
+    "kind": "question",
+    "quote": "Security Monitoring and \"Expertise\"",
+    "source": "hn",
+    "title": "Security Monitoring and \"Expertise\"",
+    "url": "https://news.ycombinator.com/item?id=50692732",
+    "views": 10
+   }
+  ],
+  "families": [
+   "hn"
+  ],
+  "firstSeenAt": "2026-12-03T12:57:24.062Z",
+  "firstStepTr": "İşletme sahiplerinin en sık karşılaştığı güvenlik risklerini belirleyip bunları sade bir dille açıklayan bir rehber hazırlamak.",
+  "id": "i-367a60f4fcc8",
+  "idea": "A simplified cybersecurity guidance and monitoring platform for non-technical business owners.",
+  "ideaTrLlm": "Teknik bilgisi olmayan işletme sahipleri için basitleştirilmiş bir siber güvenlik rehberliği ve izleme platformu.",
+  "judged": true,
+  "lastActivityAt": "2026-12-03T12:42:10Z",
+  "nextStep": {
+   "code": "prototype",
+   "params": {
+    "n": 2
+   },
+   "size": "Weekend prototype"
+  },
+  "people": 2,
+  "phrased": false,
+  "previousVerdict": null,
+  "problemTr": "Mevcut tehlikeli dijital ortamda işletmelerini nasıl güvende tutacaklarını bilememeleri ve güvenlik uzmanlığına erişimde zorlanmaları.",
+  "ruleIdea": false,
+  "score": 8.2,
+  "signature": "1d851ec97ee6",
+  "solutions": [],
+  "sources": [
+   "hn"
+  ],
+  "strength": "emerging",
+  "sub": "netsec",
+  "title": "How non-tech business owners can stay secure in current environment?",
+  "type": "product",
+  "verdict": "open",
+  "verdictSince": "2026-12-03T12:57:24.062Z",
+  "whoTr": "Teknik bilgisi olmayan küçük işletme sahipleri",
+  "whyOpenTr": "Mevcut çözümler teknik kişiler veya büyük şirketler için tasarlanmış olup, küçük işletme sahiplerinin anlayacağı dilde rehberlik sunmamaktadır."
+ },
+ "i-3b6d7c9df2ca": {
+  "counts": {
+   "complaints": 0,
+   "pay": 0,
+   "questions": 1,
+   "seeking": 1,
+   "unanswered": 2,
+   "views": 10
+  },
+  "coverage": 1.39,
+  "demandScore": 9.3,
+  "domain": "hardware",
+  "evidence": [
+   {
+    "answered": false,
+    "at": "2026-11-09T16:26:30Z",
+    "kind": "seeking",
+    "quote": "I wish there was some kind of GPU marketplace so one could just arb this opportunity.",
+    "source": "hn",
+    "title": "I wish there was some kind of GPU marketplace so one could just arb this opportunity.",
+    "url": "https://news.ycombinator.com/item?id=50427769",
+    "views": 0
+   },
+   {
+    "answered": false,
+    "at": "2026-11-30T10:35:20Z",
+    "kind": "question",
+    "quote": "Who is buying GPU spot instances from hyperscalers?",
+    "source": "hn",
+    "title": "Who is buying GPU spot instances from hyperscalers?",
+    "url": "https://news.ycombinator.com/item?id=50698136",
+    "views": 10
+   }
+  ],
+  "families": [
+   "hn"
+  ],
+  "firstSeenAt": "2026-11-30T11:01:00.445Z",
+  "firstStepTr": "Mevcut GPU spot instance sağlayıcılarını ve potansiyel alıcı/satıcıları araştırmak.",
+  "id": "i-3b6d7c9df2ca",
+  "idea": "A marketplace for GPU compute resources, potentially including spot instances.",
+  "ideaTrLlm": "GPU hesaplama kaynakları, muhtemelen spot örnekler de dahil olmak üzere bir pazar yeri.",
+  "judged": true,
+  "lastActivityAt": "2026-11-30T10:35:20Z",
+  "nextStep": {
+   "code": "differentiate",
+   "params": {},
+   "size": "Interview first"
+  },
+  "people": 2,
+  "phrased": false,
+  "previousVerdict": null,
+  "problemTr": "GPU kaynakları için merkezi bir pazar yeri eksikliği, bu da arbitraj fırsatlarının kaçırılmasına neden oluyor.",
+  "ruleIdea": false,
+  "score": 5.6,
+  "signature": "56fc005512c6",
+  "solutions": [
+   {
+    "kind": "product",
+    "similarity": 0.68,
+    "title": "gpyou",
+    "url": "https://www.producthunt.com/products/gpyou"
+   },
+   {
+    "kind": "funding",
+    "similarity": 0.6,
+    "title": "Data Center GPU Market: $1,017.4B by 2036, FMI Says",
+    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPRE9nb0dDd0EtQ3d6dTRfekV6V0M5MkpBNW5lN0hIZDN1bk9aSHNoWEd2dUF3eTAyX2Y5SWg2blBHTGJ0VHpmUk5SSm8xRTliMVotUktPcE1UYVJIQU55RnlZd3gzbmJ6NXBUX3ZvNEZKWHFSNjlobWlBM3M0MHlLWFA0R3NQZ09FbWFGc3NPcFBoU1MzN0tHeQ?oc=5"
+   },
+   {
+    "kind": "funding",
+    "similarity": 0.56,
+    "title": "NVIDIA Allegedly Engineered Scarcity By Funding AI Startups To Buy Its GPUs",
+    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOVUFpREJuUk5RTzk1YWVQSGlwVDl5bmFlMC0ydXBRbmhGeGdmMGlfc1FRRzI2NlVuNEhxZU9tZkR6Qld3RnRCdGdza3l0LTh2OHZndWVTbGYtTDRyS3ZpRHBmQWpKS1BoS09SRWxqNWlPUWlDTGk4QWtUeGlaTEREV01BcVVFOTNPVUdIZDgydXNYejdQVUNEcGRBSEhlbVRybmFNMXVTZHo0MzNwb1NV0gG0AUFVX3lxTFBJVS12T1hxME9ZUUZCd2UtdkRMSGxzZlQyYjZaRTJ1M184ejdUb1lIT05haTNOOGUxMnd5ZlFvTHYxQ1JMX0VXUXNMZ05VZXJHYl9CalNJVDBoRVlFODg0RU1KRkY3OFNOdmc5Z0pNUlhmcXRfcTg0UDJGTHlQRW1kQjNxNXpsRU9mN1hMYURoQjN3em1mTUV0eEFCQXhZb3JyWUZ0cTJEU3NVcGZwMmxqYi1Vdw?oc=5"
+   },
+   {
+    "kind": "funding",
+    "similarity": 0.53,
+    "title": "Stoa raises seed from 212 to build a GPU exchange",
+    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQUG53Y0tyaUNxSVFGWGp4VWE5RXJWbnlkaDRXV2x6RDZybl9CaFJJSnVqYlVITDJLSW9Objg0SWJqMGRVMkZxZUs1eGd4VFRHc01ZSC1jY2hZUUQ4N25QRTZPa1pOdjYwbEpyOTVUV0NIeTRIUjlmaEFjNDJXc2xvQWptRGN6VzQ2bFA0?oc=5"
+   },
+   {
+    "kind": "funding",
+    "similarity": 0.53,
+    "title": "Tendrils Compute raises $30 million to challenge CPU and GPU chips",
+    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNdDBNS3pNVjVZTklLbUZOSmkxNmZZSHB4M3Y0eDU5OU4zWnN5WHVERjlCX3BvZl81NjZCdkc0MXoyMzNXMzVreVJKZnByR2pJNFItQl80RDJhczBtN0tHWkNfNVVTVmdKQzVvZEdpYUVDY2Jzbjl1dHlZdHpYYTVaTVd2bndJR1A5ajQ0UzZSc2g2QWZiM2xyTXVR?oc=5"
+   }
+  ],
+  "sources": [
+   "hn"
+  ],
+  "strength": "emerging",
+  "sub": "compute",
+  "title": "Who is buying GPU spot instances from hyperscalers?",
+  "type": "startup",
+  "verdict": "partial",
+  "verdictSince": "2026-11-30T11:01:00.445Z",
+  "whoTr": "GPU kaynaklarına erişmek veya bunları arbitraj etmek isteyen bireyler ve şirketler.",
+  "whyOpenTr": "Kullanıcılar, GPU kaynaklarını alıp satabilecekleri veya arbitraj yapabilecekleri bir platformun eksikliğini açıkça dile getiriyorlar."
+ },
+ "i-4a2226954514": {
+  "counts": {
+   "complaints": 0,
+   "pay": 0,
+   "questions": 3,
+   "seeking": 0,
+   "unanswered": 3,
+   "views": 107
+  },
+  "coverage": 5.66,
+  "demandScore": 13,
+  "domain": "computer",
+  "evidence": [
+   {
+    "answered": false,
+    "at": "2026-12-03T12:54:41.157Z",
+    "kind": "question",
+    "quote": "Can AI agents successfully pose as humans? How do we detect the difference?",
+    "source": "forum:discuss.huggingface.co",
+    "title": "Can AI agents successfully pose as humans? How do we detect the difference?",
+    "url": "https://discuss.huggingface.co/t/can-ai-agents-successfully-pose-as-humans-how-do-we-detect-the-difference/193068",
+    "views": 67
+   },
+   {
+    "answered": false,
+    "at": "2026-12-05T08:42:24Z",
+    "kind": "question",
+    "quote": "How are human creators distinguishing their work now in a sea of AI slop",
+    "source": "hn",
+    "title": "How are human creators distinguishing their work now in a sea of AI slop",
+    "url": "https://news.ycombinator.com/item?id=50771536",
+    "views": 30
+   },
+   {
+    "answered": false,
+    "at": "2026-11-28T16:19:53Z",
+    "kind": "question",
+    "quote": "How can humans prove to AI that we are conscious?",
+    "source": "hn",
+    "title": "How can humans prove to AI that we are conscious?",
+    "url": "https://news.ycombinator.com/item?id=50679123",
+    "views": 10
+   }
+  ],
+  "families": [
+   "forum",
+   "hn"
+  ],
+  "firstSeenAt": "2026-12-05T12:20:24.133Z",
+  "firstStepTr": "İnsan yaratımlarını kriptografik olarak imzalayan bir prototip tasarlamak",
+  "id": "i-4a2226954514",
+  "idea": "A human authorship verification tool",
+  "ideaTrLlm": "Bir insan yazarlığı doğrulama aracı",
+  "judged": true,
+  "lastActivityAt": "2026-12-05T08:42:24Z",
+  "nextStep": {
+   "code": "differentiate",
+   "params": {},
+   "size": "Interview first"
+  },
+  "people": 3,
+  "phrased": false,
+  "previousVerdict": null,
+  "problemTr": "Yapay zeka içerik denizinde insan yapımı işleri ayırt edememe",
+  "ruleIdea": false,
+  "score": 3.3,
+  "signature": "47012b215ee4",
+  "solutions": [
+   {
+    "kind": "launch",
+    "similarity": 0.6,
+    "title": "Show HN: AlgebrixIdentity – Give Every AI Agent Identity, Governance and Mandate",
+    "url": "https://news.ycombinator.com/item?id=50727898"
+   },
+   {
+    "kind": "launch",
+    "similarity": 0.6,
+    "title": "Show HN: EXTREMELY Autonomous Agents – an open-source AI agency on your desktop",
+    "url": "https://news.ycombinator.com/item?id=50744631"
+   },
+   {
+    "kind": "funding",
+    "similarity": 0.59,
+    "title": "Amazon study finds AI models can build agent harnesses but struggle to improve them",
+    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5pamVhUzkzUXRjcGxWRmlkUDNRMHpjaGxWQ3ZUS2wwSWtPNzhmWTFEUDhBblZPYU9EUm5pdzk1REU1SXBrYzVfSUFMZTh0LTFzaklzM2ZWSXd5N3BzQXZKdlQ3U3ZtaVp3b1RPS003VDVlTmRXa3JCeQ?oc=5"
+   },
+   {
+    "kind": "funding",
+    "similarity": 0.56,
+    "title": "Trinitite Co-Founder Dustin Allen Says AI Agents Need Test-Driven Governance on Tomorrow, Today",
+    "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPWWpHc0tSb1B5Vklod1JpMXR3dk5YLUNidVRYSlpVcnI0T0VkbjVfa28yb3NsRkstSk4tQnktazNObGFUS3V1d3dBREl0bTRPeWdNLUtvVHM1UmVHTW91T0ZaejNMdVdvLTZYV3dUYW13dm54VTNEdjlGRUFKNWVLR3VzUnJMWUh3VFdqbHpoQmRUNmtIXzhtYi1Cbm9ESXRQY3Ffd2xIUDF2aUtFa2VUN01VeUtHSWs5bkNtQTZQUEx4VXc1eGtlQk9wd2xZUkxvdVZrSFlWczE?oc=5"
+   },
+   {
+    "kind": "product",
+    "similarity": 0.55,
+    "title": "OpenEight",
+    "url": "https://www.producthunt.com/products/openeight"
+   },
+   {
+    "kind": "product",
+    "similarity": 0.55,
+    "title": "Qube",
+    "url": "https://www.producthunt.com/products/qube-6"
+   }
+  ],
+  "sources": [
+   "forum:discuss.huggingface.co",
+   "hn"
+  ],
+  "strength": "strong",
+  "sub": "ai",
+  "title": "Can AI agents successfully pose as humans? How do we detect the difference?",
+  "type": "startup",
+  "verdict": "crowded",
+  "verdictSince": "2026-12-05T12:20:24.133Z",
+  "whoTr": "İçerik üreticileri ve web siteleri",
+  "whyOpenTr": "Mevcut platformlar ve araçlar yapay zeka slop içerikleri engellemekte yetersiz kalıyor"
+ },
+ "i-5669fff6b3bb": {
+  "counts": {
+   "complaints": 0,
+   "pay": 0,
+   "questions": 0,
+   "seeking": 1,
+   "unanswered": 1,
+   "views": 62
+  },
+  "coverage": 0,
+  "demandScore": 7.3,
+  "domain": "computer",
+  "evidence": [
+   {
+    "answered": false,
+    "at": "2026-11-27T11:55:53.000Z",
+    "kind": "seeking",
+    "quote": "Converter from 3D movie to normal movie",
+    "source": "se:softwarerecs",
+    "title": "Converter from 3D movie to normal movie",
+    "url": "https://softwarerecs.stackexchange.com/questions/95854/converter-from-3d-movie-to-normal-movie",
+    "views": 62
+   }
+  ],
+  "families": [
+   "stackexchange"
+  ],
+  "firstSeenAt": "2026-11-29T21:16:35.535Z",
+  "firstStepTr": "Temel bir 3D-2D dönüşüm algoritması geliştirmek.",
+  "id": "i-5669fff6b3bb",
+  "idea": "A 3D movie to normal movie converter.",
+  "ideaTrLlm": "3D filmleri normal filmlere dönüştüren bir yazılım.",
+  "judged": true,
+  "lastActivityAt": "2026-11-27T11:55:53.000Z",
+  "nextStep": {
+   "code": "validate",
+   "params": {},
+   "size": "Interview first"
+  },
+  "people": 1,
+  "phrased": false,
+  "previousVerdict": null,
+  "problemTr": "Kullanıcılar 3D filmleri standart 2D formatına dönüştürmek için bir araca ihtiyaç duyuyor.",
+  "ruleIdea": false,
+  "score": 7.3,
+  "signature": "5669fff6b3bb",
+  "solutions": [],
+  "sources": [
+   "se:softwarerecs"
+  ],
+  "strength": "signal",
+  "sub": "devtools",
+  "title": "Converter from 3D movie to normal movie",
+  "type": "product",
+  "verdict": "open",
+  "verdictSince": "2026-11-29T21:16:35.535Z",
+  "whoTr": "3D filmleri standart 2D formatında izlemek isteyen kullanıcılar.",
+  "whyOpenTr": "Alıntıda doğrudan bir neden belirtilmemiş, ancak böyle bir aracın eksikliği hissediliyor."
+ },
+ "i-59c0cdd510ab": {
+  "counts": {
+   "complaints": 0,
+   "pay": 0,
+   "questions": 0,
+   "seeking": 2,
+   "unanswered": 2,
+   "views": 0
+  },
+  "coverage": 0,
+  "demandScore": 9.8,
+  "domain": "computer",
+  "evidence": [
+   {
+    "answered": false,
+    "at": "2026-11-30T10:15:31Z",
+    "kind": "seeking",
+    "quote": "For most home/personal projects, the alternative to no AI assistance wasn't hiring humans.",
+    "source": "hn",
+    "title": "For most home/personal projects, the alternative to no AI assistance wasn't hiring humans.",
+    "url": "https://news.ycombinator.com/item?id=50697983",
+    "views": 0
+   },
+   {
+    "answered": false,
+    "at": "2026-11-30T10:46:48Z",
+    "kind": "seeking",
+    "quote": "For most home/personal projects, the alternative to no AI assistance wasn't hiring humans.",
+    "source": "hn",
+    "title": "For most home/personal projects, the alternative to no AI assistance wasn't hiring humans.",
+    "url": "https://news.ycombinator.com/item?id=50698236",
+    "views": 0
+   }
+  ],
+  "families": [
+   "hn"
+  ],
+  "firstSeenAt": "2026-11-30T10:44:53.676Z",
+  "firstStepTr": "Kişisel proje sahiplerinin en çok hangi alanlarda AI desteğine ihtiyaç duyduğunu belirlemek için anket yapmak.",
+  "id": "i-59c0cdd510ab",
+  "idea": "An AI assistant specifically designed for home and personal projects.",
+  "ideaTrLlm": "Ev ve kişisel projeler için özel olarak tasarlanmış bir yapay zeka asistanı.",
+  "judged": true,
+  "lastActivityAt": "2026-11-30T10:46:48Z",
+  "nextStep": {
+   "code": "prototype",
+   "params": {
+    "n": 2
+   },
+   "size": "Weekend prototype"
+  },
+  "people": 2,
+  "phrased": true,
+  "previousVerdict": null,
+  "problemTr": "Kişisel projelerde yapay zeka desteğine ihtiyaç duyuluyor ancak insan kiralamak bir seçenek değil.",
+  "ruleIdea": true,
+  "score": 9.8,
+  "signature": "dd97288fea8a",
+  "solutions": [],
+  "sources": [
+   "hn"
+  ],
+  "strength": "emerging",
+  "sub": "ai",
+  "title": "For most home/personal projects, the alternative to no AI assistance wasn't hiring humans.",
+  "type": "product",
+  "verdict": "open",
+  "verdictSince": "2026-11-30T10:44:53.676Z",
+  "whoTr": "Ev ve kişisel projelerle uğraşan bireyler.",
+  "whyOpenTr": "Mevcut AI çözümleri muhtemelen kişisel projelerin bütçe veya karmaşıklık gereksinimlerini karşılamıyor, bu da insan kiralamanın bir alternatif olmamasından anlaşılıyor."
+ },
+ "i-60c57ce6dd66": {
+  "counts": {
+   "complaints": 0,
+   "pay": 1,
+   "questions": 0,
+   "seeking": 0,
+   "unanswered": 1,
+   "views": 0
+  },
+  "coverage": 0,
+  "demandScore": 8,
+  "domain": "mechanical",
+  "evidence": [
+   {
+    "answered": false,
+    "at": "2026-11-11T07:10:24Z",
+    "kind": "pay",
+    "quote": "If you ask who would pay for Apple local models, I would.",
+    "source": "hn",
+    "title": "If you ask who would pay for Apple local models, I would.",
+    "url": "https://news.ycombinator.com/item?id=50450531",
+    "views": 0
+   }
+  ],
+  "families": [
+   "hn"
+  ],
+  "firstSeenAt": "2026-11-27T13:38:46.939Z",
+  "firstStepTr": "Yapay zeka modellerini Apple silikonunda yerel olarak verimli bir şekilde çalıştırmak için geliştirme veya taşıma fizibilitesini araştırmak.",
+  "id": "i-60c57ce6dd66",
+  "idea": "A service or product offering Apple-optimized local AI models.",
+  "ideaTrLlm": "Apple için optimize edilmiş yerel yapay zeka modelleri sunan bir hizmet veya ürün.",
+  "judged": true,
+  "lastActivityAt": "2026-11-11T07:10:24Z",
+  "nextStep": {
+   "code": "talk_payers",
+   "params": {
+    "n": 1
+   },
+   "size": "Interview first"
+  },
+  "people": 1,
+  "phrased": false,
+  "previousVerdict": null,
+  "problemTr": "Apple cihazları için özel olarak optimize edilmiş veya kolayca erişilebilir yerel yapay zeka modellerinin eksikliği.",
+  "ruleIdea": false,
+  "score": 8,
+  "signature": "60c57ce6dd66",
+  "solutions": [],
+  "sources": [
+   "hn"
+  ],
+  "strength": "signal",
+  "sub": "cad",
+  "title": "If you ask who would pay for Apple local models, I would.",
+  "type": "startup",
+  "verdict": "open",
+  "verdictSince": "2026-11-27T13:38:46.939Z",
+  "whoTr": "Yapay zeka modellerini yerel olarak Apple donanımında çalıştırmak isteyen kullanıcılar.",
+  "whyOpenTr": "Kullanıcı ödeme yapmaya istekli olduğunu belirtiyor, bu da böyle modellere yönelik mevcut karşılanmamış bir ihtiyacı ima ediyor."
+ },
+ "i-6b82334160dc": {
+  "counts": {
+   "complaints": 0,
+   "pay": 0,
+   "questions": 2,
+   "seeking": 4,
+   "unanswered": 6,
+   "views": 20
+  },
+  "coverage": 29.52,
+  "demandScore": 19.7,
+  "domain": "computer",
+  "evidence": [
+   {
+    "answered": false,
+    "at": "2026-11-01T15:51:22Z",
+    "kind": "seeking",
+    "quote": "Now we have so many different and powerful agents: OpenClaw, Hermes Agent, Muse, Dots, Claude Code, Codex,… more coming. I let everyone run separately but have to copy and paste the same questions from one to another to check their responses. There should be better ways to coordinate all of these ag",
+    "source": "hn",
+    "title": "Ask HN: How do you manage your personal agents?",
+    "url": "https://news.ycombinator.com/item?id=50326764",
+    "views": 0
+   },
+   {
+    "answered": false,
+    "at": "2026-11-07T10:01:48Z",
+    "kind": "seeking",
+    "quote": "Hi Guys,\nlike many of you I work with AI agents every day and across several clients.\nThe major time cost for me is to re-explaining context and past decisions, client rules, that we already do. To finish every tools as its own memory.\nSo I’m curious how you actually handle this:\n1. When you start a",
+    "source": "hn",
+    "title": "Ask HN: How do you manage your AI agents' context across clients and projects?",
+    "url": "https://news.ycombinator.com/item?id=50403153",
+    "views": 0
+   },
+   {
+    "answered": false,
+    "at": "2026-11-25T15:37:45Z",
+    "kind": "seeking",
+    "quote": "How are you handling context for the long-running agents?",
+    "source": "hn",
+    "title": "How are you handling context for the long-running agents?",
+    "url": "https://news.ycombinator.com/item?id=50643418",
+    "views": 0
+   },
+   {
+    "answered": false,
+    "at": "2026-11-28T14:48:46Z",
+    "kind": "seeking",
+    "quote": "how do you handle/plan to handle configurations across different agents?",
+    "source": "hn",
+    "title": "how do you handle/plan to handle configurations across different agents?",
+    "url": "https://news.ycombinator.com/item?id=50678240",
+    "views": 0
+   },
+   {
+    "answered": false,
+    "at": "2026-11-28T17:44:08Z",
+    "kind": "question",
+    "quote": "What are you doing while your agents are working?",
+    "source": "hn",
+    "title": "What are you doing while your agents are working?",
+    "url": "https://news.ycombinator.com/item?id=50680076",
+    "views": 10
+   },
+   {
+    "answered": false,
+    "at": "2026-12-01T22:42:59Z",
+    "kind": "question",
+    "quote": "What do you do when you're waiting for your agents to finish running?",
+    "source": "hn",
+    "title": "What do you do when you're waiting for your agents to finish running?",
+    "url": "https://news.ycombinator.com/item?id=50722110",
+    "views": 10
+   }
+  ],
+  "families": [
+   "hn"
+  ],
+  "firstSeenAt": "2026-11-27T03:01:33.711Z",
+  "firstStepTr": "Kullanıcıların farklı yapay zeka ajanlarına tek bir arayüzden komut göndermesine ve temel bağlamı paylaşmasına olanak tanıyan bir prototip geliştirmek.",
+  "id": "i-6b82334160dc",
+  "idea": "An AI agent orchestration and context management platform",
+  "ideaTrLlm": "Bir yapay zeka ajanı orkestrasyon ve bağlam yönetim platformu",
+  "judged": true,
+  "lastActivityAt": "2026-12-01T22:42:59Z",
+  "nextStep": {
+   "code": "differentiate",
+   "params": {},
+   "size": "Interview first"
+  },
+  "people": 6,
+  "phrased": true,
+  "previousVerdict": null,
+  "problemTr": "Farklı yapay zeka ajanlarına aynı soruları kopyalayıp yapıştırmak, bağlamı ve geçmiş kararları tekrar tekrar açıklamak ve ajanlar arası konfigürasyonları yönetmek zaman kaybına neden oluyor.",
+  "ruleIdea": true,
+  "score": 4.9,
+  "signature": "5970b94f2b07",
+  "solutions": [
+   {
+    "kind": "launch",
+    "similarity": 0.67,
+    "title": "Show HN: A curated list of agentic coding workflows",
+    "url": "https://news.ycombinator.com/item?id=50738925"
+   },
+   {
+    "kind": "launch",
+    "similarity": 0.67,
+    "title": "Show HN: AgentWitch – lessons that survive the next coding-agent session",
+    "url": "https://news.ycombinator.com/item?id=50681313"
+   },
+   {
+    "kind": "launch",
+    "similarity": 0.63,
+    "title": "Show HN: Multi Agent Orchestration Setup",
+    "url": "https://news.ycombinator.com/item?id=50689297"
+   },
+   {
+    "kind": "launch",
+    "similarity": 0.63,
+    "title": "Show HN: AI Agent Infrastructure and Memory Compaction Specifications",
+    "url": "https://news.ycombinator.com/item?id=50712127"
+   },
+   {
+    "kind": "product",
+    "similarity": 0.62,
+    "title": "Monton",
+    "url": "https://www.producthunt.com/products/monton"
+   },
+   {
+    "kind": "launch",
+    "similarity": 0.61,
+    "title": "Show HN: Agents Director, an alpha app for assembling AGENTS.md files",
+    "url": "https://news.ycombinator.com/item?id=50691041"
+   }
+  ],
+  "sources": [
+   "hn"
+  ],
+  "strength": "emerging",
+  "sub": "ai",
+  "title": "How are you handling context for the long-running agents?",
+  "type": "startup",
+  "verdict": "crowded",
+  "verdictSince": "2026-11-27T03:01:33.711Z",
+  "whoTr": "Birden fazla yapay zeka ajanıyla çalışan ve bağlamı, geçmiş kararları ve konfigürasyonları yönetmekte zorlanan profesyoneller.",
+  "whyOpenTr": "Alıntılarda, insanların bu sorunları nasıl çözdüklerini veya çözmeyi planladıklarını sordukları, mevcut birleşik bir çözümden bahsetmedikleri görülüyor."
+ },
+ "i-7cfc55bb6488": {
+  "counts": {
+   "complaints": 0,
+   "pay": 0,
+   "questions": 1,
+   "seeking": 1,
+   "unanswered": 2,
+   "views": 313
+  },
+  "coverage": 0,
+  "demandScore": 10.8,
+  "domain": "computer",
+  "evidence": [
+   {
+    "answered": false,
+    "at": "2026-11-16T08:42:16.334Z",
+    "kind": "seeking",
+    "quote": "How Do You Handle Variable-Length Video Clips in a PyTorch DataLoader?",
+    "source": "forum:discuss.pytorch.org",
+    "title": "How Do You Handle Variable-Length Video Clips in a PyTorch DataLoader?",
+    "url": "https://discuss.pytorch.org/t/how-do-you-handle-variable-length-video-clips-in-a-pytorch-dataloader/225909",
+    "views": 236
+   },
+   {
+    "answered": false,
+    "at": "2026-11-03T06:03:34.701Z",
+    "kind": "question",
+    "quote": "How Do You Evaluate Segment-Level Video Retrieval in PyTorch?",
+    "source": "forum:discuss.pytorch.org",
+    "title": "How Do You Evaluate Segment-Level Video Retrieval in PyTorch?",
+    "url": "https://discuss.pytorch.org/t/how-do-you-evaluate-segment-level-video-retrieval-in-pytorch/225730",
+    "views": 77
+   }
+  ],
+  "families": [
+   "forum"
+  ],
+  "firstSeenAt": "2026-11-27T13:38:46.939Z",
+  "firstStepTr": "Değişken uzunluktaki video klipleri PyTorch DataLoader'a entegre etmek için temel bir veri yapısı ve örnek bir işleme akışı tasarlamak.",
+  "id": "i-7cfc55bb6488",
+  "idea": "A PyTorch library for efficient handling of variable-length video clips and segment-level video retrieval.",
+  "ideaTrLlm": "Değişken uzunluktaki video klipleri ve segment düzeyinde video geri alımını verimli bir şekilde işlemek için bir PyTorch kütüphanesi.",
+  "judged": true,
+  "lastActivityAt": "2026-11-16T08:42:16.334Z",
+  "nextStep": {
+   "code": "prototype",
+   "params": {
+    "n": 2
+   },
+   "size": "Weekend prototype"
+  },
+  "people": 2,
+  "phrased": true,
+  "previousVerdict": null,
+  "problemTr": "PyTorch'ta değişken uzunluktaki video klipleri işlemek ve segment düzeyinde video geri alımını değerlendirmek için standart ve verimli yöntemler bulmakta zorlanıyorlar.",
+  "ruleIdea": true,
+  "score": 10.8,
+  "signature": "692f66472a54",
+  "solutions": [],
+  "sources": [
+   "forum:discuss.pytorch.org"
+  ],
+  "strength": "emerging",
+  "sub": "devtools",
+  "title": "How Do You Evaluate Segment-Level Video Retrieval in PyTorch?",
+  "type": "project",
+  "verdict": "open",
+  "verdictSince": "2026-11-27T13:38:46.939Z",
+  "whoTr": "PyTorch kullanarak video verileriyle çalışan araştırmacılar ve geliştiriciler.",
+  "whyOpenTr": "Mevcut PyTorch DataLoader'larının ve değerlendirme metotlarının bu spesifik video işleme zorlukları için doğrudan bir çözüm sunmadığı anlaşılıyor."
+ },
+ "i-8eb07e67a2c0": {
+  "counts": {
+   "complaints": 0,
+   "pay": 0,
+   "questions": 1,
+   "seeking": 3,
+   "unanswered": 3,
+   "views": 10
+  },
+  "coverage": 3.83,
+  "demandScore": 15.5,
+  "domain": "computer",
+  "evidence": [
+   {
+    "answered": false,
+    "at": "2026-11-08T12:19:37Z",
+    "kind": "seeking",
+    "quote": "How do you handle the errors that the agents make?",
+    "source": "hn",
+    "title": "How do you handle the errors that the agents make?",
+    "url": "https://news.ycombinator.com/item?id=50412635",
+    "views": 0
+   },
+   {
+    "answered": false,
+    "at": "2026-11-12T13:49:03Z",
+    "kind": "seeking",
+    "quote": "How do you handle teammates who haven’t yet mastered getting their agents to produce a level of quality and elegance?",
+    "source": "hn",
+    "title": "How do you handle teammates who haven’t yet mastered getting their agents to produce a level of quality and elegance?",
+    "url": "https://news.ycombinator.com/item?id=50467044",
+    "views": 0
+   },
+   {
+    "answered": false,
+    "at": "2026-11-14T02:22:53Z",
+    "kind": "seeking",
+    "quote": "How do you manage review loops where the agents nit their way through nonsensical (but real) edge cases?",
+    "source": "hn",
+    "title": "How do you manage review loops where the agents nit their way through nonsensical (but real) edge cases?",
+    "url": "https://news.ycombinator.com/item?id=50493003",
+    "views": 0
+   },
+   {
+    "answered": true,
+    "at": "2026-12-01T09:29:00Z",
+    "kind": "question",
+    "quote": "How do you do review in the age of agents?",
+    "source": "hn",
+    "title": "How do you do review in the age of agents?",
+    "url": "https://news.ycombinator.com/item?id=50712692",
+    "views": 10
+   }
+  ],
+  "families": [
+   "hn"
+  ],
+  "firstSeenAt": "2026-11-27T13:38:46.939Z",
+  "firstStepTr": "Ajanların yaptığı hataları otomatik olarak tespit eden ve raporlayan bir prototip geliştirmek.",
+  "id": "i-8eb07e67a2c0",
+  "idea": "An AI agent error and quality management platform.",
+  "ideaTrLlm": "Yapay zeka ajan hataları ve kalite yönetim platformu.",
+  "judged": true,
+  "lastActivityAt": "2026-12-01T09:29:00Z",
+  "nextStep": {
+   "code": "differentiate",
+   "params": {},
+   "size": "Interview first"
+  },
+  "people": 4,
+  "phrased": true,
+  "previousVerdict": "partial",
+  "problemTr": "Yapay zeka ajanlarının yaptığı hataları yönetmek, onların ürettiği içeriğin kalitesini artırmak ve ajanların dahil olduğu inceleme süreçlerini verimli hale getirmek mevcut araçlarla zorlu.",
+  "ruleIdea": true,
+  "score": 3.9,
+  "signature": "208b0f7115af",
+  "solutions": [
+   {
+    "kind": "launch",
+    "similarity": 0.59,
+    "title": "Show HN: AgentWitch – lessons that survive the next coding-agent session",
+    "url": "https://news.ycombinator.com/item?id=50681313"
+   },
+   {
+    "kind": "launch",
+    "similarity": 0.58,
+    "title": "Show HN: A curated list of agentic coding workflows",
+    "url": "https://news.ycombinator.com/item?id=50738925"
+   },
+   {
+    "kind": "launch",
+    "similarity": 0.57,
+    "title": "Show HN: Orc – Compose coding agents into inspectable workflows",
+    "url": "https://news.ycombinator.com/item?id=50748768"
+   },
+   {
+    "kind": "launch",
+    "similarity": 0.57,
+    "title": "Show HN: Briefatto Board – CI checks for designs made by AI agents",
+    "url": "https://news.ycombinator.com/item?id=50716140"
+   },
+   {
+    "kind": "launch",
+    "similarity": 0.55,
+    "title": "Show HN: Strata, a Proved Language for Agents",
+    "url": "https://news.ycombinator.com/item?id=50727862"
+   },
+   {
+    "kind": "launch",
+    "similarity": 0.55,
+    "title": "Show HN: Aethens – audit the tests that score coding agents",
+    "url": "https://news.ycombinator.com/item?id=50680863"
+   }
+  ],
+  "sources": [
+   "hn"
+  ],
+  "strength": "emerging",
+  "sub": "ai",
+  "title": "How do you do review in the age of agents?",
+  "type": "startup",
+  "verdict": "crowded",
+  "verdictSince": "2026-12-01T15:52:10.631Z",
+  "whoTr": "Yapay zeka ajanlarını iş süreçlerine entegre eden ve onların hatalarını, kalitesini yönetmekte zorlanan ekipler ve yöneticiler.",
+  "whyOpenTr": "İnsanlar, ajanların hatalarını nasıl yöneteceklerini, kalitelerini nasıl artıracaklarını ve inceleme döngülerinde anlamsız durumlarla nasıl başa çıkacaklarını aktif olarak soruyorlar, bu da mevcut bir çözümün olmadığını veya yetersiz olduğunu gösteriyor."
+ },
+ "i-8eb8cd2fa46e": {
+  "counts": {
+   "complaints": 0,
+   "pay": 0,
+   "questions": 1,
+   "seeking": 1,
+   "unanswered": 2,
+   "views": 10
+  },
+  "coverage": 14.09,
+  "demandScore": 9.3,
+  "domain": "computer",
+  "evidence": [
+   {
+    "answered": false,
+    "at": "2026-11-27T00:07:43Z",
+    "kind": "seeking",
+    "quote": "Is this meant to be an alternative to harnesses like Claude Code as well?",
+    "source": "hn",
+    "title": "Is this meant to be an alternative to harnesses like Claude Code as well?",
+    "url": "https://news.ycombinator.com/item?id=50661244",
+    "views": 0
+   },
+   {
+    "answered": false,
+    "at": "2026-11-30T07:52:01Z",
+    "kind": "question",
+    "quote": "Claude Code and AI agents read local files directly",
+    "source": "hn",
+    "title": "Claude Code and AI agents read local files directly",
+    "url": "https://news.ycombinator.com/item?id=50696959",
+    "views": 10
+   }
+  ],
+  "families": [
+   "hn"
+  ],
+  "firstSeenAt": "2026-12-05T11:28:19.170Z",
+  "firstStepTr": "Claude Code'un yerel dosya erişim mekanizmalarını ve kullanıcıların bu konudaki beklentilerini detaylıca araştırmak.",
+  "id": "i-8eb8cd2fa46e",
+  "idea": "An alternative AI agent harness or platform, addressing concerns like direct local file access.",
+  "ideaTrLlm": "Mevcut Claude Code gibi çözümlere alternatif sunan, özellikle yerel dosya erişimi gibi konuları ele alan bir yapay zeka ajanı kontrol/yönetim platformu.",
+  "judged": true,
+  "lastActivityAt": "2026-11-30T07:52:01Z",
+  "nextStep": {
+   "code": "differentiate",
+   "params": {},
+   "size": "Interview first"
+  },
+  "people": 2,
+  "phrased": true,
+  "previousVerdict": null,
+  "problemTr": "Kullanıcılar, Claude Code gibi mevcut yapay zeka ajanı 'harness'lerinin yerel dosyalara doğrudan erişimi konusunda endişeler taşıyor veya alternatif çözümler arıyor.",
+  "ruleIdea": true,
+  "score": 2.3,
+  "signature": "4944eb80d693",
+  "solutions": [
+   {
+    "kind": "new_repo",
+    "similarity": 0.66,
+    "title": "itsthecsguy/ratchet",
+    "url": "https://github.com/itsthecsguy/ratchet"
+   },
+   {
+    "kind": "product",
+    "similarity": 0.66,
+    "title": "airoom",
+    "url": "https://www.producthunt.com/products/airoom"
+   },
+   {
+    "kind": "new_repo",
+    "similarity": 0.61,
+    "title": "guluguludog0-commits/officepals",
+    "url": "https://github.com/guluguludog0-commits/officepals"
+   },
+   {
+    "kind": "launch",
+    "similarity": 0.61,
+    "title": "Show HN: Claude Code hooks that stop agents from reading secret values",
+    "url": "https://news.ycombinator.com/item?id=50760961"
+   },
+   {
+    "kind": "launch",
+    "similarity": 0.6,
+    "title": "Show HN: Preflight CLI – a localscanner for AI coding agent skills",
+    "url": "https://news.ycombinator.com/item?id=50682134"
+   },
+   {
+    "kind": "launch",
+    "similarity": 0.58,
+    "title": "Show HN: AgentProof – A flight recorder for Claude Code and MCP agents",
+    "url": "https://news.ycombinator.com/item?id=50742903"
+   }
+  ],
+  "sources": [
+   "hn"
+  ],
+  "strength": "emerging",
+  "sub": "ai",
+  "title": "Claude Code and AI agents read local files directly",
+  "type": "product",
+  "verdict": "crowded",
+  "verdictSince": "2026-12-05T11:28:19.170Z",
+  "whoTr": "Yapay zeka ajanlarını (örn. Claude Code) kullanan ve onların yerel dosya erişimi gibi konularda alternatif veya daha iyi kontrol arayan geliştiriciler ve şirketler.",
+  "whyOpenTr": "Mevcut 'harness'lerin yerel dosya erişimi gibi belirli yönleri konusunda alternatif arayışı olduğu belirtiliyor, bu da piyasada bir boşluk olduğunu düşündürüyor."
+ },
+ "i-8f24de6bbef3": {
+  "counts": {
+   "complaints": 0,
+   "pay": 0,
+   "questions": 0,
+   "seeking": 1,
+   "unanswered": 1,
+   "views": 36
+  },
+  "coverage": 0,
+  "demandScore": 7.1,
+  "domain": "computer",
+  "evidence": [
+   {
+    "answered": false,
+    "at": "2026-11-18T11:58:51.000Z",
+    "kind": "seeking",
+    "quote": "What software can help me organize and manage personal files stored across multiple cloud storage services?",
+    "source": "se:softwarerecs",
+    "title": "What software can help me organize and manage personal files stored across multiple cloud storage services?",
+    "url": "https://softwarerecs.stackexchange.com/questions/95804/what-software-can-help-me-organize-and-manage-personal-files-stored-across-multi",
+    "views": 36
+   }
+  ],
+  "families": [
+   "stackexchange"
+  ],
+  "firstSeenAt": "2026-11-27T13:38:46.939Z",
+  "firstStepTr": "İki popüler bulut depolama hizmetini (örneğin Google Drive ve Dropbox) entegre edebilen ve temel dosya listeleme, arama ve taşıma işlevlerini sunan bir masaüstü veya web uygulaması prototipi geliştirmek.",
+  "id": "i-8f24de6bbef3",
+  "idea": "A personal file management software for multiple cloud storage services.",
+  "ideaTrLlm": "Birden fazla bulut depolama hizmetindeki kişisel dosyaları düzenlemek ve yönetmek için bir yazılım.",
+  "judged": true,
+  "lastActivityAt": "2026-11-18T11:58:51.000Z",
+  "nextStep": {
+   "code": "validate",
+   "params": {},
+   "size": "Interview first"
+  },
+  "people": 1,
+  "phrased": true,
+  "previousVerdict": null,
+  "problemTr": "Kişisel dosyalarını birden fazla bulut depolama hizmetinde organize etmek ve yönetmekte zorlanıyorlar.",
+  "ruleIdea": true,
+  "score": 7.1,
+  "signature": "8f24de6bbef3",
+  "solutions": [],
+  "sources": [
+   "se:softwarerecs"
+  ],
+  "strength": "signal",
+  "sub": "apps",
+  "title": "What software can help me organize and manage personal files stored across multiple cloud storage services?",
+  "type": "product",
+  "verdict": "open",
+  "verdictSince": "2026-11-27T13:38:46.939Z",
+  "whoTr": "Birden fazla bulut depolama hizmeti kullanan bireyler.",
+  "whyOpenTr": "Mevcut çözümlerin bu ihtiyacı tam olarak karşılamadığı veya kullanıcıların aradığı entegre bir deneyimi sunmadığı anlaşılıyor."
+ },
+ "i-b55236610145": {
+  "counts": {
+   "complaints": 0,
+   "pay": 0,
+   "questions": 0,
+   "seeking": 1,
+   "unanswered": 0,
+   "views": 541
+  },
+  "coverage": 0.8,
+  "demandScore": 7.2,
+  "domain": "computer",
+  "evidence": [
+   {
+    "answered": true,
+    "at": "2026-11-07T18:11:07.000Z",
+    "kind": "seeking",
+    "quote": "What software provides a markup language for wireframing?",
+    "source": "se:softwarerecs",
+    "title": "What software provides a markup language for wireframing?",
+    "url": "https://softwarerecs.stackexchange.com/questions/95772/what-software-provides-a-markup-language-for-wireframing",
+    "views": 541
+   }
+  ],
+  "families": [
+   "stackexchange"
+  ],
+  "firstSeenAt": "2026-11-27T13:38:46.939Z",
+  "firstStepTr": "Temel bir işaretleme dili sözdizimi tanımlayıp basit bir HTML/CSS çıktısı veren bir prototip oluşturmak.",
+  "id": "i-b55236610145",
+  "idea": "A wireframing tool that uses a markup language.",
+  "ideaTrLlm": "İşaretleme dili kullanan bir wireframing aracı.",
+  "judged": true,
+  "lastActivityAt": "2026-11-07T18:11:07.000Z",
+  "nextStep": {
+   "code": "validate",
+   "params": {},
+   "size": "Interview first"
+  },
+  "people": 1,
+  "phrased": true,
+  "previousVerdict": null,
+  "problemTr": "Mevcut wireframing araçlarının işaretleme dili tabanlı olmaması veya yeterli olmaması.",
+  "ruleIdea": true,
+  "score": 4.3,
+  "signature": "b55236610145",
+  "solutions": [],
+  "sources": [
+   "se:softwarerecs"
+  ],
+  "strength": "signal",
+  "sub": "devtools",
+  "title": "What software provides a markup language for wireframing?",
+  "type": "product",
+  "verdict": "partial",
+  "verdictSince": "2026-11-27T13:38:46.939Z",
+  "whoTr": "Wireframing için işaretleme dili arayan yazılımcılar veya tasarımcılar.",
+  "whyOpenTr": "Kullanıcı, wireframing için işaretleme dili sağlayan bir yazılım arıyor, bu da mevcut çözümlerin bu ihtiyacı karşılamadığını düşündürüyor."
+ },
+ "i-c92dbb8631f8": {
+  "counts": {
+   "complaints": 0,
+   "pay": 0,
+   "questions": 0,
+   "seeking": 2,
+   "unanswered": 2,
+   "views": 24
+  },
+  "coverage": 6.69,
+  "demandScore": 13.2,
+  "domain": "computer",
+  "evidence": [
+   {
+    "answered": false,
+    "at": "2026-11-24T23:38:58.000Z",
+    "kind": "seeking",
+    "quote": "How do I give my Hermes agents permanent memory, institutional knowledge, and intelligent model routing?",
+    "source": "se:softwarerecs",
+    "title": "How do I give my Hermes agents permanent memory, institutional knowledge, and intelligent model routing?",
+    "url": "https://softwarerecs.stackexchange.com/questions/95836/how-do-i-give-my-hermes-agents-permanent-memory-institutional-knowledge-and-in",
+    "views": 24
+   },
+   {
+    "answered": false,
+    "at": "2026-11-03T20:31:45Z",
+    "kind": "seeking",
+    "quote": "How are you handling memory for your own agents?",
+    "source": "hn",
+    "title": "How are you handling memory for your own agents?",
+    "url": "https://news.ycombinator.com/item?id=50357768",
+    "views": 0
+   }
+  ],
+  "families": [
+   "hn",
+   "stackexchange"
+  ],
+  "firstSeenAt": "2026-11-27T13:38:46.939Z",
+  "firstStepTr": "Basit bir vektör veritabanı kullanarak bir ajanın geçmiş etkileşimlerini hatırlamasını sağlayan bir bellek modülü prototipi oluşturmak.",
+  "id": "i-c92dbb8631f8",
+  "idea": "A system or library to provide permanent memory, institutional knowledge, and intelligent model routing for AI agents.",
+  "ideaTrLlm": "Yapay zeka ajanlarına kalıcı bellek, kurumsal bilgi ve akıllı model yönlendirme sağlayan bir sistem veya kütüphane.",
+  "judged": true,
+  "lastActivityAt": "2026-11-24T23:38:58.000Z",
+  "nextStep": {
+   "code": "differentiate",
+   "params": {},
+   "size": "Interview first"
+  },
+  "people": 2,
+  "phrased": true,
+  "previousVerdict": null,
+  "problemTr": "Yapay zeka ajanlarına kalıcı bellek ve kurumsal bilgi kazandırmanın zorluğu.",
+  "ruleIdea": true,
+  "score": 3.3,
+  "signature": "868f7cf22f42",
+  "solutions": [
+   {
+    "kind": "product",
+    "similarity": 0.75,
+    "title": "MemoryWorks",
+    "url": "https://www.producthunt.com/products/memoryworks"
+   },
+   {
+    "kind": "launch",
+    "similarity": 0.63,
+    "title": "Show HN: AI Agent Infrastructure and Memory Compaction Specifications",
+    "url": "https://news.ycombinator.com/item?id=50712127"
+   },
+   {
+    "kind": "product",
+    "similarity": 0.63,
+    "title": "Remora",
+    "url": "https://www.producthunt.com/products/remora-6"
+   },
+   {
+    "kind": "product",
+    "similarity": 0.63,
+    "title": "Notion Notetaker",
+    "url": "https://www.producthunt.com/products/notion"
+   },
+   {
+    "kind": "product",
+    "similarity": 0.58,
+    "title": "Claude-Mem Cloud Sync",
+    "url": "https://www.producthunt.com/products/claude-mem"
+   },
+   {
+    "kind": "new_repo",
+    "similarity": 0.57,
+    "title": "JZzzzStudio/CosmicPhantom",
+    "url": "https://github.com/JZzzzStudio/CosmicPhantom"
+   }
+  ],
+  "sources": [
+   "hn",
+   "se:softwarerecs"
+  ],
+  "strength": "emerging",
+  "sub": "ai",
+  "title": "How do I give my Hermes agents permanent memory, institutional knowledge, and intelligent model routing?",
+  "type": "product",
+  "verdict": "crowded",
+  "verdictSince": "2026-11-27T13:38:46.939Z",
+  "whoTr": "Yapay zeka ajanlarının uzun süreli hafızaya ve bilgi yönetimine ihtiyaç duyan geliştiriciler ve şirketler.",
+  "whyOpenTr": "Kullanıcılar, ajanlarına kalıcı bellek ve kurumsal bilgi nasıl vereceklerini soruyorlar, bu da bu konuda hazır ve kolay bir çözümün olmadığını düşündürüyor."
+ },
+ "i-ca0167b0cd52": {
+  "counts": {
+   "complaints": 0,
+   "pay": 0,
+   "questions": 0,
+   "seeking": 1,
+   "unanswered": 1,
+   "views": 54
+  },
+  "coverage": 0,
+  "demandScore": 7.2,
+  "domain": "computer",
+  "evidence": [
+   {
+    "answered": false,
+    "at": "2026-11-13T12:49:46.000Z",
+    "kind": "seeking",
+    "quote": "What software can help manage large volumes of data for long-term archiving?",
+    "source": "se:softwarerecs",
+    "title": "What software can help manage large volumes of data for long-term archiving?",
+    "url": "https://softwarerecs.stackexchange.com/questions/95787/what-software-can-help-manage-large-volumes-of-data-for-long-term-archiving",
+    "views": 54
+   }
+  ],
+  "families": [
+   "stackexchange"
+  ],
+  "firstSeenAt": "2026-11-27T13:38:46.939Z",
+  "firstStepTr": "Temel veri depolama, indeksleme ve basit bir geri yükleme özelliği sunan bir MVP (Minimum Viable Product) geliştirmek.",
+  "id": "i-ca0167b0cd52",
+  "idea": "A comprehensive data management and archiving software for large volumes of data.",
+  "ideaTrLlm": "Büyük hacimli veriler için kapsamlı bir veri yönetimi ve uzun süreli arşivleme yazılımı.",
+  "judged": true,
+  "lastActivityAt": "2026-11-13T12:49:46.000Z",
+  "nextStep": {
+   "code": "validate",
+   "params": {},
+   "size": "Interview first"
+  },
+  "people": 1,
+  "phrased": true,
+  "previousVerdict": null,
+  "problemTr": "Büyük hacimli verilerin uzun süreli arşivlenmesi ve yönetilmesi için uygun, entegre ve kullanıcı dostu bir yazılım bulmak zor olabilir.",
+  "ruleIdea": true,
+  "score": 7.2,
+  "signature": "ca0167b0cd52",
+  "solutions": [],
+  "sources": [
+   "se:softwarerecs"
+  ],
+  "strength": "signal",
+  "sub": "data",
+  "title": "What software can help manage large volumes of data for long-term archiving?",
+  "type": "product",
+  "verdict": "open",
+  "verdictSince": "2026-11-27T13:38:46.939Z",
+  "whoTr": "Büyük miktarda veriyi uzun vadeli arşivlemek ve yönetmek isteyen kuruluşlar veya bireyler.",
+  "whyOpenTr": "Kullanıcı, büyük hacimli verileri uzun vadeli arşivlemek için hangi yazılımların yardımcı olabileceğini sorarak, bu alanda net veya yeterli bir çözüm bulamadığını ima ediyor."
+ },
+ "i-cff6346fb1fd": {
+  "counts": {
+   "complaints": 3,
+   "pay": 0,
+   "questions": 0,
+   "seeking": 0,
+   "unanswered": 0,
+   "views": 0
+  },
+  "coverage": 0,
+  "demandScore": 6,
+  "domain": "computer",
+  "evidence": [
+   {
+    "answered": false,
+    "at": "2026-12-01T16:38:54Z",
+    "kind": "complaint",
+    "quote": "Available every day 10:00–22:00 IST, with overlap for US and EU teams\nWilling to relocate: No — global remote\nTechnologies: Python, SQL, LLM evaluation (inspect_evals, lm-evaluation-harness, TruLens), agent systems, Vertex AI / Gemini, OpenAI, Anthropic, BigQuery, Snowflake, dbt, GCP, Azure, structu",
+    "source": "hn",
+    "title": "Available every day 10:00–22:00 IST, with overlap for US and EU teams\nWilling to relocate: No — global remote\nTechnologies: Python, SQL, LLM evaluation (inspect_evals, lm-evaluatio",
+    "url": "https://news.ycombinator.com/item?id=50717186",
+    "views": 0
+   },
+   {
+    "answered": false,
+    "at": "2026-12-01T16:11:42Z",
+    "kind": "complaint",
+    "quote": "Location: Brazil (UTC-3)\nRemote: Yes. Happy to overlap substantially with US/Canada, European, Australian or New Zealand working hours.\nWilling to relocate: No\nTechnologies: Python | LangGraph | LangChain | Graphiti/Neo4j | RAG/graphRAG | P",
+    "source": "hn",
+    "title": "Location: Brazil (UTC-3)\nRemote: Yes. Happy to overlap substantially with US/Canada, European, Australian or New Zealand working hours.\nWilling to relocate: No\nTechnologies: Python",
+    "url": "https://news.ycombinator.com/item?id=50716801",
+    "views": 0
+   },
+   {
+    "answered": false,
+    "at": "2026-12-01T18:40:27Z",
+    "kind": "complaint",
+    "quote": "Location: Pisa, Italy (CET)\nRemote: Yes, remote only\nWilling to relocate: No\nTechnologies: Python, LLM/agent orchestration, local embeddings, retrieval evaluation, AWS (Lambda/SQS/EventBridge), Terraform, Django, PostgreSQL, LightGBM/PyTorc",
+    "source": "hn",
+    "title": "Location: Pisa, Italy (CET)\nRemote: Yes, remote only\nWilling to relocate: No\nTechnologies: Python, LLM/agent orchestration, local embeddings, retrieval evaluation, AWS (Lambda/SQS/",
+    "url": "https://news.ycombinator.com/item?id=50719112",
+    "views": 0
+   }
+  ],
+  "families": [
+   "hn"
+  ],
+  "firstSeenAt": "2026-12-01T18:42:13.136Z",
+  "firstStepTr": "Uzaktan çalışmak isteyen AI/LLM geliştiricilerinin profillerini ve aradıkları iş türlerini toplayan basit bir web sitesi veya form oluşturmak.",
+  "id": "i-cff6346fb1fd",
+  "idea": "A specialized remote job matching platform for AI/LLM developers unwilling to relocate.",
+  "ideaTrLlm": "Uzaktan çalışmaya istekli, yer değiştirmeyen yapay zeka/LLM geliştiricileri için özel bir iş eşleştirme platformu.",
+  "judged": true,
+  "lastActivityAt": "2026-12-01T18:40:27Z",
+  "nextStep": {
+   "code": "prototype",
+   "params": {
+    "n": 3
+   },
+   "size": "Weekend prototype"
+  },
+  "people": 3,
+  "phrased": false,
+  "previousVerdict": null,
+  "problemTr": "Bu yetenekli geliştiriciler, yer değiştirme kısıtlamaları nedeniyle küresel iş fırsatlarına erişmekte zorlanıyorlar ve yeteneklerine uygun uzaktan iş bulmakta güçlük çekiyorlar.",
+  "ruleIdea": true,
+  "score": 6,
+  "signature": "3e4268d5b887",
+  "solutions": [],
+  "sources": [
+   "hn"
+  ],
+  "strength": "emerging",
+  "sub": "ai",
+  "title": "Location: Pisa, Italy (CET)\nRemote: Yes, remote only\nWilling to relocate: No\nTechnologies: Python, LLM/agent orchestration, local embeddings, retrieval evaluation, AWS (Lambda/SQS/",
+  "type": "startup",
+  "verdict": "open",
+  "verdictSince": "2026-12-01T18:42:13.136Z",
+  "whoTr": "Uzaktan çalışmak isteyen ve yer değiştirmeyecek, yapay zeka ve büyük dil modelleri (LLM) konusunda uzman geliştiriciler.",
+  "whyOpenTr": "Alıntılar, bu kişilerin belirli teknolojilerde (Python, LangChain, LLM değerlendirme, ajan sistemleri vb.) uzmanlaştığını ve açıkça 'uzaktan' ve 'yer değiştirmeyeceğim' dediklerini gösteriyor, bu da mevcut genel iş platformlarının bu özel ihtiyacı yeterince karşılamadığını düşündürüyor."
+ },
+ "i-d44c2cbe3e27": {
+  "counts": {
+   "complaints": 0,
+   "pay": 0,
+   "questions": 0,
+   "seeking": 1,
+   "unanswered": 1,
+   "views": 58
+  },
+  "coverage": 0,
+  "demandScore": 7.3,
+  "domain": "computer",
+  "evidence": [
+   {
+    "answered": false,
+    "at": "2026-11-09T00:44:03.000Z",
+    "kind": "seeking",
+    "quote": "Does any software provide a graphical interface to sign text with an SSH key?",
+    "source": "se:softwarerecs",
+    "title": "Does any software provide a graphical interface to sign text with an SSH key?",
+    "url": "https://softwarerecs.stackexchange.com/questions/95777/does-any-software-provide-a-graphical-interface-to-sign-text-with-an-ssh-key",
+    "views": 58
+   }
+  ],
+  "families": [
+   "stackexchange"
+  ],
+  "firstSeenAt": "2026-11-27T13:38:46.939Z",
+  "firstStepTr": "SSH anahtarıyla metin imzalama işlemini gerçekleştiren temel bir komut satırı aracını GUI'ye bağlayan basit bir prototip oluşturmak.",
+  "id": "i-d44c2cbe3e27",
+  "idea": "A graphical tool to sign text using an SSH key.",
+  "ideaTrLlm": "SSH anahtarı kullanarak metin imzalamak için grafik arayüzlü bir araç.",
+  "judged": true,
+  "lastActivityAt": "2026-11-09T00:44:03.000Z",
+  "nextStep": {
+   "code": "validate",
+   "params": {},
+   "size": "Interview first"
+  },
+  "people": 1,
+  "phrased": false,
+  "previousVerdict": null,
+  "problemTr": "Mevcut SSH anahtarıyla metin imzalama yöntemleri genellikle komut satırı tabanlıdır ve grafik arayüz arayan kullanıcılar için pratik değildir.",
+  "ruleIdea": false,
+  "score": 7.3,
+  "signature": "d44c2cbe3e27",
+  "solutions": [],
+  "sources": [
+   "se:softwarerecs"
+  ],
+  "strength": "signal",
+  "sub": "devtools",
+  "title": "Does any software provide a graphical interface to sign text with an SSH key?",
+  "type": "project",
+  "verdict": "open",
+  "verdictSince": "2026-11-27T13:38:46.939Z",
+  "whoTr": "Metinleri SSH anahtarlarıyla grafik arayüz üzerinden imzalamak isteyen kullanıcılar.",
+  "whyOpenTr": "Kullanıcı, SSH anahtarıyla metin imzalamak için grafik arayüzlü bir yazılım arıyor, bu da mevcut çözümlerin bu ihtiyacı karşılamadığını düşündürüyor."
+ },
+ "i-df8550fa9274": {
+  "counts": {
+   "complaints": 0,
+   "pay": 0,
+   "questions": 2,
+   "seeking": 0,
+   "unanswered": 2,
+   "views": 216
+  },
+  "coverage": 0,
+  "demandScore": 9.1,
+  "domain": "computer",
+  "evidence": [
+   {
+    "answered": false,
+    "at": "2026-11-23T08:09:30.270Z",
+    "kind": "question",
+    "quote": "How Do You Normalize Action Labels Across Different Robot Platforms in PyTorch?",
+    "source": "forum:discuss.pytorch.org",
+    "title": "How Do You Normalize Action Labels Across Different Robot Platforms in PyTorch?",
+    "url": "https://discuss.pytorch.org/t/how-do-you-normalize-action-labels-across-different-robot-platforms-in-pytorch/226027",
+    "views": 121
+   },
+   {
+    "answered": false,
+    "at": "2026-11-27T07:04:20.652Z",
+    "kind": "question",
+    "quote": "How Do You Integrate Active Learning with a PyTorch Robot Dataset?",
+    "source": "forum:discuss.pytorch.org",
+    "title": "How Do You Integrate Active Learning with a PyTorch Robot Dataset?",
+    "url": "https://discuss.pytorch.org/t/how-do-you-integrate-active-learning-with-a-pytorch-robot-dataset/226081",
+    "views": 95
+   }
+  ],
+  "families": [
+   "forum"
+  ],
+  "firstSeenAt": "2026-11-27T13:38:46.939Z",
+  "firstStepTr": "Farklı robot platformlarından gelen eylem etiketlerini ortak bir formata dönüştüren temel bir normalleştirme modülü tasarlamak.",
+  "id": "i-df8550fa9274",
+  "idea": "A PyTorch-based library for normalizing robot action labels and integrating active learning with robot datasets.",
+  "ideaTrLlm": "Robot eylem etiketlerini normalleştirmek ve robot veri kümeleriyle aktif öğrenmeyi entegre etmek için PyTorch tabanlı bir kütüphane.",
+  "judged": true,
+  "lastActivityAt": "2026-11-27T07:04:20.652Z",
+  "nextStep": {
+   "code": "prototype",
+   "params": {
+    "n": 2
+   },
+   "size": "Weekend prototype"
+  },
+  "people": 2,
+  "phrased": false,
+  "previousVerdict": null,
+  "problemTr": "Farklı robot platformlarındaki eylem etiketlerini standartlaştırmakta ve robot veri kümelerine aktif öğrenmeyi entegre etmekte zorlanıyorlar.",
+  "ruleIdea": false,
+  "score": 9.1,
+  "signature": "f77b805d89a2",
+  "solutions": [],
+  "sources": [
+   "forum:discuss.pytorch.org"
+  ],
+  "strength": "emerging",
+  "sub": "ai",
+  "title": "How Do You Normalize Action Labels Across Different Robot Platforms in PyTorch?",
+  "type": "project",
+  "verdict": "open",
+  "verdictSince": "2026-11-27T13:38:46.939Z",
+  "whoTr": "PyTorch kullanarak robotik veri kümeleri ve eylem etiketleri üzerinde çalışan araştırmacılar ve geliştiriciler.",
+  "whyOpenTr": "Robotik alanında PyTorch ile bu spesifik sorunları ele alan standart bir çözüm veya kütüphane eksikliği olduğu anlaşılıyor."
+ },
+ "i-eb130ca2c9a0": {
+  "counts": {
+   "complaints": 0,
+   "pay": 1,
+   "questions": 1,
+   "seeking": 0,
+   "unanswered": 1,
+   "views": 10
+  },
+  "coverage": 9,
+  "demandScore": 10.8,
+  "domain": "computer",
+  "evidence": [
+   {
+    "answered": false,
+    "at": "2026-11-06T16:06:24Z",
+    "kind": "pay",
+    "quote": "I would pay half that for an AI agent to do emailing and scheduling and contract rounds.",
+    "source": "hn",
+    "title": "I would pay half that for an AI agent to do emailing and scheduling and contract rounds.",
+    "url": "https://news.ycombinator.com/item?id=50394143",
+    "views": 0
+   },
+   {
+    "answered": true,
+    "at": "2026-11-27T23:31:19Z",
+    "kind": "question",
+    "quote": "I was hired by an AI agent",
+    "source": "hn",
+    "title": "I was hired by an AI agent",
+    "url": "https://news.ycombinator.com/item?id=50672702",
+    "views": 10
+   }
+  ],
+  "families": [
+   "hn"
+  ],
+  "firstSeenAt": "2026-11-28T00:23:43.266Z",
+  "firstStepTr": "E-posta taslakları oluşturma ve takvim randevuları ayarlama gibi temel idari görevleri otomatikleştiren bir MVP (Minimum Viable Product) geliştirmek.",
+  "id": "i-eb130ca2c9a0",
+  "idea": "An AI agent for administrative tasks like emailing, scheduling, and contract management.",
+  "ideaTrLlm": "E-posta, zamanlama ve sözleşme yönetimi gibi idari görevler için bir yapay zeka ajanı.",
+  "judged": true,
+  "lastActivityAt": "2026-11-27T23:31:19Z",
+  "nextStep": {
+   "code": "talk_payers",
+   "params": {
+    "n": 1
+   },
+   "size": "Interview first"
+  },
+  "people": 2,
+  "phrased": false,
+  "previousVerdict": null,
+  "problemTr": "İnsanlar, e-posta yazma, toplantı ayarlama ve sözleşme süreçlerini yönetme gibi zaman alıcı idari görevler için otomasyon ve yardım arıyor.",
+  "ruleIdea": false,
+  "score": 2.7,
+  "signature": "63b16340285c",
+  "solutions": [
+   {
+    "kind": "funding",
+    "similarity": 0.7,
+    "title": "Atsumell raises $1.15M to prep company workflows for AI agents",
+    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQSl85SlpNWkVaT19LaFUwMUlIVzNuM3ZKaGd2anRsVHgxUzJxcjRBb1lSeWVjLTR5LXZjWGFJTDQybW1IVU9MWE9velhKNUJsQWVuYWF2Ym16RlJEWVNwbUZ4Z243UWtvdm56UVY4dnFZSEkxbGMyN0NQbEhfTDhKcmsxRkFRM3hSSENRQ1FTRm9fZzdueGcwVVFSSQ?oc=5"
+   },
+   {
+    "kind": "funding",
+    "similarity": 0.65,
+    "title": "Alike raises $5.5M to keep AI coding agents from duplicating work",
+    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQZEdPMXZXS0I4VHZ1TFpsLU42dm9kNmwzTTNqWDFwY3Z2OUdUbWU1MkpCcHg4ZTVqeEpuSW9maV9QRXFXa2tWNGZ4aGp3X3lRSWc0eUp1SUhFUFIwNzlsUzQyVVZ4RnJNcG45NDhPdzNqWGt2NTliaVJpdmpNVHZWYWZXbkl0Z1N0bkJic2lJLXBZT3d2ODVIbDdUOVdtN0k?oc=5"
+   },
+   {
+    "kind": "funding",
+    "similarity": 0.61,
+    "title": "AI agent startup AgnitioAI files to raise $2M, has $350K so far",
+    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNODhsWGdNam95QWxzdW8xTU1vaU5uU0w4Y25jdkJzdjIyVVZjNlhreXl4QVpTREg0UFB2ck5nWF8tVnlWeThMYzkzaHBWNFpSMktTdGpYaWlWbDJPQkxvaWhaN3Z4SzdQd01aVFN6MDB2NHJZQWRTRmNMQ0pLaUwxNWdJTFNWS0pJb05YM2FGQ2NtdUh6ZVlQZWVB?oc=5"
+   },
+   {
+    "kind": "funding",
+    "similarity": 0.61,
+    "title": "This startup says AI agents are tripping over each other. It raised $5.5 million from A16z to help them work together.",
+    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNaUZEUUZNUE9IT2hEMkR5QkJFSTNLNWdLcFFfamVkU1ZRRGNQOGlpOGgzeFpSR25aSjV6QVo1QXE3aHYweTd0UGc5V1RzVDJsdU9pbWJTMVlXRmlpdk5KZVVSb0NlVGs2XzVXVG5JRUlMTzM1UGxwTVplU25yZEdraTRyc0NZajFGUE1DNzAwUmF6dHAwVVdYUWczOU9vUQ?oc=5"
+   },
+   {
+    "kind": "funding",
+    "similarity": 0.59,
+    "title": "Pippa Labs lands £500k to build trusted AI agents",
+    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQaDE1Z0ltTFNvcUlENnhwb2ZmY0xiNllJSGl5OTItYnBjUEJRaUVja3luTngxa3duSzZNQW44Nlc1M2pxeGpsZFdtRlhkRnk5My1MTUlCVnk4MkNjc0k3LWd5RzltU1RfOFBvSG1YMWtiZkpPYTJJc3pMRDUwMVdLUHowd1gtVGpQdVE?oc=5"
+   },
+   {
+    "kind": "funding",
+    "similarity": 0.59,
+    "title": "ProCogia lands C$1.35M federal grant to scale enterprise AI agents",
+    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNQVpZbjhPeTJ4dVB5NHFtaURkRlJOcWkzRjFKU2Q3LTViMFFnZEZUU2p6ci05LTQ3NEIxQWlDaFRVb1JFR1V6Ny1jYXVGLTV0Mk9GQmVLMF9qMEp5Ry1WQTNaWlhwUGNvRk9fOWF2UjExOFVoZXRYY21qSmJXeU9mT0J5WUdnWF9zaEhkMFkwQ1VzQld6TjI0SVZsd3hHMlBNbVE?oc=5"
+   }
+  ],
+  "sources": [
+   "hn"
+  ],
+  "strength": "emerging",
+  "sub": "ai",
+  "title": "I would pay half that for an AI agent to do emailing and scheduling and contract rounds.",
+  "type": "startup",
+  "verdict": "crowded",
+  "verdictSince": "2026-11-28T00:23:43.266Z",
+  "whoTr": "E-posta, zamanlama ve sözleşme süreçleriyle uğraşan profesyoneller veya şirketler.",
+  "whyOpenTr": "Alıntılardan anlaşıldığı kadarıyla, bu tür bir yapay zeka ajanı için ödeme yapmaya istekli bir talep var ve mevcut çözümler bu ihtiyacı tam olarak karşılamıyor gibi görünüyor."
+ },
+ "i-eeb6bef6635c": {
+  "counts": {
+   "complaints": 0,
+   "pay": 1,
+   "questions": 0,
+   "seeking": 0,
+   "unanswered": 1,
+   "views": 0
+  },
+  "coverage": 0,
+  "demandScore": 8,
+  "domain": "computer",
+  "evidence": [
+   {
+    "answered": false,
+    "at": "2026-10-29T18:36:39Z",
+    "kind": "pay",
+    "quote": "If frontier labs wanted to improve \"LLMs for communication\" they would pay for reasoning traces to be produced which reproduced the thought process of writers/speakers thinking about their audiences.",
+    "source": "hn",
+    "title": "If frontier labs wanted to improve \"LLMs for communication\" they would pay for reasoning traces to be produced which reproduced the thought ",
+    "url": "https://news.ycombinator.com/item?id=50293838",
+    "views": 0
+   }
+  ],
+  "families": [
+   "hn"
+  ],
+  "firstSeenAt": "2026-11-27T13:38:46.939Z",
+  "firstStepTr": "Kitleye duyarlı iletişimle ilgili insan düşünce süreçlerini yakalamak veya simüle etmek için bir metodoloji geliştirmek.",
+  "id": "i-eeb6bef6635c",
+  "idea": "A service or tool that generates reasoning traces reproducing human thought processes for communication, specifically for training LLMs.",
+  "ideaTrLlm": "İletişim için insan düşünce süreçlerini yeniden üreten muhakeme izleri üreten bir hizmet veya araç, özellikle büyük dil modellerini (LLM) eğitmek için.",
+  "judged": true,
+  "lastActivityAt": "2026-10-29T18:36:39Z",
+  "nextStep": {
+   "code": "talk_payers",
+   "params": {
+    "n": 1
+   },
+   "size": "Interview first"
+  },
+  "people": 1,
+  "phrased": false,
+  "previousVerdict": null,
+  "problemTr": "LLM'lerin iletişim yeteneklerini, insan düşünce süreçlerini anlayarak geliştirmeleri gerekiyor.",
+  "ruleIdea": false,
+  "score": 8,
+  "signature": "eeb6bef6635c",
+  "solutions": [],
+  "sources": [
+   "hn"
+  ],
+  "strength": "signal",
+  "sub": "ai",
+  "title": "If frontier labs wanted to improve \"LLMs for communication\" they would pay for reasoning traces to be produced which reproduced the thought ",
+  "type": "startup",
+  "verdict": "open",
+  "verdictSince": "2026-11-27T13:38:46.939Z",
+  "whoTr": "İletişim için LLM'ler üzerinde çalışan öncü laboratuvarlar.",
+  "whyOpenTr": "Alıntı, laboratuvarların iyileştirmek isteseler 'muhakeme izleri için ödeme yapacaklarını' belirtiyor, bu da bu verinin/hizmetin kolayca bulunmadığını gösteriyor."
+ },
+ "i-f4bb35da4e2f": {
+  "counts": {
+   "complaints": 0,
+   "pay": 0,
+   "questions": 2,
+   "seeking": 0,
+   "unanswered": 2,
+   "views": 86
+  },
+  "coverage": 0,
+  "demandScore": 8.7,
+  "domain": "math",
+  "evidence": [
+   {
+    "answered": false,
+    "at": "2026-11-25T02:55:12.000Z",
+    "kind": "question",
+    "quote": "Methods that use ML techniques to extract interpretable params from open ended data?",
+    "source": "se:scicomp",
+    "title": "Methods that use ML techniques to extract interpretable params from open ended data?",
+    "url": "https://scicomp.stackexchange.com/questions/45601/methods-that-use-ml-techniques-to-extract-interpretable-params-from-open-ended-d",
+    "views": 45
+   },
+   {
+    "answered": false,
+    "at": "2026-11-25T17:41:21.000Z",
+    "kind": "question",
+    "quote": "Methods that use ML techniques to extract interpretable params from open ended data?",
+    "source": "se:stats",
+    "title": "Methods that use ML techniques to extract interpretable params from open ended data?",
+    "url": "https://stats.stackexchange.com/questions/678846/methods-that-use-ml-techniques-to-extract-interpretable-params-from-open-ended-d",
+    "views": 41
+   }
+  ],
+  "families": [
+   "stackexchange"
+  ],
+  "firstSeenAt": "2026-11-27T13:38:46.939Z",
+  "firstStepTr": "Metin gibi açık uçlu verilerden temel özellikler çıkarabilen ve bu özellikleri basit yorumlanabilir modellerle ilişkilendirebilen bir prototip geliştirmek.",
+  "id": "i-f4bb35da4e2f",
+  "idea": "An open-source library for extracting interpretable parameters from open-ended data using machine learning techniques.",
+  "ideaTrLlm": "Makine öğrenimi tekniklerini kullanarak açık uçlu verilerden yorumlanabilir parametreler çıkarmak için açık kaynaklı bir kütüphane.",
+  "judged": true,
+  "lastActivityAt": "2026-11-25T17:41:21.000Z",
+  "nextStep": {
+   "code": "prototype",
+   "params": {
+    "n": 2
+   },
+   "size": "Weekend prototype"
+  },
+  "people": 2,
+  "phrased": false,
+  "previousVerdict": null,
+  "problemTr": "Makine öğrenimi tekniklerini kullanarak açık uçlu verilerden yorumlanabilir parametreler elde etmek için uygun yöntemler arıyorlar.",
+  "ruleIdea": false,
+  "score": 8.7,
+  "signature": "9c24669ec7f4",
+  "solutions": [],
+  "sources": [
+   "se:scicomp",
+   "se:stats"
+  ],
+  "strength": "emerging",
+  "sub": "stats",
+  "title": "Methods that use ML techniques to extract interpretable params from open ended data?",
+  "type": "project",
+  "verdict": "open",
+  "verdictSince": "2026-11-27T13:38:46.939Z",
+  "whoTr": "Açık uçlu verilerden anlamlı ve yorumlanabilir parametreler çıkarmak isteyen veri bilimciler ve araştırmacılar.",
+  "whyOpenTr": "Açık uçlu verilerden yorumlanabilir parametreler çıkarmaya odaklanan özel bir ML kütüphanesi veya metodoloji setinin eksikliği olduğu anlaşılıyor."
+ }
+}
